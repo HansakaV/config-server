@@ -7,4 +7,4 @@ spring:
       uri: mongodb://localhost:27017/bus_depot_bus_db
 
 gcp:
-  bucket-id: ${GCP_BUCKET_ID:bus-depot-images-70}
+  bucket-id: ${GCP_BUCKET_ID:bus-depot-images-123}

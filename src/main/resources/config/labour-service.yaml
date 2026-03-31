@@ -3,9 +3,9 @@ server:
 
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/bus_depot_labour_db?createDatabaseIfNotExist=true
-    username: root
-    password: 
+    url: jdbc:mysql://34.47.166.206:3306/bus_depot_labour_db?createDatabaseIfNotExist=true
+    username: bus_user
+    password: 1234
     driver-class-name: com.mysql.cj.jdbc.Driver
   jpa:
     hibernate:

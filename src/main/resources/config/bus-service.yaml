@@ -4,7 +4,7 @@ server:
 spring:
   cloud:
     gcp:
-      project-id: ${GCP_PROJECT_ID:bus-depot-management-491905 }
+      project-id: ${GCP_PROJECT_ID:bus-depot-management-491905}
       storage:
         enabled: true
   data:
